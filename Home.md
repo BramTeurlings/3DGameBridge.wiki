@@ -16,10 +16,7 @@ To install Game Bridge using ReShade, please follow the instructions in the docu
 Alternatively, there is an installer available for use on the 3DGameBridgeGUI repository:<br/>
 [Game Bridge Installer (Please read the release notes)](https://github.com/BramTeurlings/3DGameBridgeGUI/releases/tag/v0.1.0_installer)
 
-## Code Contributions
-If you want to contribute to the project, that's great! Please let either [@Bram](https://discordapp.com/users/150228832002113536) or [@Joey](https://discordapp.com/users/191631836009463819) know if you need any help getting started.
-
-### Code Conventions
+## Code Conventions
 In order to keep the repo somewhat clean, we set up [a doc containing the code conventions we'd like to adhere to](https://docs.google.com/document/d/1mYjsWdWhKdVjgc639hNoqFpKtnVTbTRmOcpre0uQEb8/edit?usp=sharing).
 
 ## Known ReShade addon issues
@@ -28,3 +25,6 @@ This is often due to the Epic Games overlay. One of the SR SDK's DLLs is protect
 
 ### Other issues
 Please refer to the ``Known limitations and issues`` section of the [Game Bridge Installation Guide](https://docs.google.com/document/d/1ZlB1LhWfolDzp-nI4ojzc0AbdSv05lwYqka7FpztK8Y/edit?usp=sharing).
+
+### Questions & Feedback
+If you have any questions or feedback, please contact either [@Bram](https://discordapp.com/users/150228832002113536) or [@Joey](https://discordapp.com/users/191631836009463819) on Discord.
