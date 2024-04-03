@@ -22,7 +22,7 @@ If you want to contribute to the project, that's great! Please let either [@Bram
 ### Code Conventions
 In order to keep the repo somewhat clean, we set up [a doc containing the code conventions we'd like to adhere to](https://docs.google.com/document/d/1mYjsWdWhKdVjgc639hNoqFpKtnVTbTRmOcpre0uQEb8/edit?usp=sharing).
 
-## Known addon issues
+## Known ReShade addon issues
 ### Game Crash on startup
 This is often due to the Epic Games overlay. One of the SR SDK's DLLs is protected which causes a crash inside the overlay. To resolve this issue, [follow this guide](https://docs.google.com/document/d/1zqN5OTA6qQcOVg4sCsEolUwo8az4_cQGtYxPW43lPEY/edit?usp=sharing).
 
