@@ -9,12 +9,23 @@ This is an overview of all the projects within Game Bridge.
 * [3DGameBridgeGUI](https://github.com/BramTeurlings/3DGameBridgeGUI) > Repo containing any front-end projects related to Game Bridge such as an installer
 * [XRGameBridge](https://github.com/JoeyAnthony/XRGameBridge) > An implementation to make Game Bridge compatible with OpenXR for use with mods like UEVR and other XR apps
 
-# Installing Game Bridge using ReShade
+# Installing Game Bridge
+### Installing the Game Bridge ReShade addon v1.0.0 or newer
+You can simply select the Game Bridge addon inside the official [ReShade installer with addon support](https://reshade.me/).
+
+Alternatively, you can manually copy the pre-built addon file from the [addon repo](https://github.com/JoeyAnthony/3DGameBridgeProjects/releases) and copy it to your game's directory after installing ReShade.
+
+### Installing the Game Bridge ReShade addon v0.3.0 or older
 To install Game Bridge using ReShade, please follow the instructions in the document below:<br/>
-[Game Bridge Installation Guide](https://docs.google.com/document/d/1ZlB1LhWfolDzp-nI4ojzc0AbdSv05lwYqka7FpztK8Y/edit?usp=sharing)
+[Game Bridge Installation Guide](https://docs.google.com/document/d/1-Bx-eI-Zz6q8SvqKErwS5HuoltFtf70-88EB3qfdIkg/edit?usp=sharing)
 
 Alternatively, there is an installer available for use on the 3DGameBridgeGUI repository:<br/>
 [Game Bridge Installer (Please read the release notes)](https://github.com/BramTeurlings/3DGameBridgeGUI/releases/tag/v0.1.0_installer)
+
+### Installing XR Game Bridge
+Download the latest release from the [XRGameBridge repo](https://github.com/JoeyAnthony/XRGameBridge/releases) and open the attached GUI. Set XRGameBridge as your active XR Runtime and make sure the EOS overlay is disabled.
+
+You can then use UEVR to inject into a game and it will work with your LeiaSR screen.
 
 ## Code Conventions
 In order to keep the repo somewhat clean, we set up [a doc containing the code conventions we'd like to adhere to](https://docs.google.com/document/d/1mYjsWdWhKdVjgc639hNoqFpKtnVTbTRmOcpre0uQEb8/edit?usp=sharing).
