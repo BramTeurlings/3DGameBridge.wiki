@@ -3,7 +3,7 @@ This project, initially started as a passion project, has spun-off from Leia Inc
 Thanks again to Leia Inc and former Dimenco for their support, we still strive to get SR in the hands of as many people as possible out of love for the technology.
 
 ## What is Game Bridge?
-Game Bridge is an op source project aimed at hobbyists and 3D enthusiasts. It enables the use of LeiaSR displays with popular methods of 3D game conversion.
+Game Bridge is an open source project aimed at hobbyists and 3D enthusiasts. It enables the use of LeiaSR displays with popular methods of 3D game conversion.
 It supports the use of the following 3D conversion tools:
 - Geo-11
 - Depth3D Shader (ReShade)
