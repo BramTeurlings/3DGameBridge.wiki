@@ -8,7 +8,7 @@ It supports the use of the following 3D conversion tools:
 - Geo-11
 - Depth3D Shader (ReShade)
 - Geo3D
-- Native 3D
+- Native 3D (SBS)
 - UEVR
 
 # Project overview
