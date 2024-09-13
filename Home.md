@@ -29,7 +29,7 @@ To install Game Bridge using ReShade, please follow the instructions in the docu
 [Game Bridge Installation Guide](https://docs.google.com/document/d/1-Bx-eI-Zz6q8SvqKErwS5HuoltFtf70-88EB3qfdIkg/edit?usp=sharing)
 
 Alternatively, there is an installer available for use on the 3DGameBridgeGUI repository:<br/>
-[Game Bridge Installer (Please read the release notes)](https://github.com/BramTeurlings/3DGameBridgeGUI/releases/tag/v0.1.0_installer)
+[Game Bridge Installer (Please read the release notes)](https://github.com/BramTeurlings/3DGameBridgeGUI/releases/)
 
 ### Installing XR Game Bridge
 Download the latest release from the [XRGameBridge repo](https://github.com/JoeyAnthony/XRGameBridge/releases) and open the attached GUI. Set XRGameBridge as your active XR Runtime and make sure the EOS overlay is disabled.
