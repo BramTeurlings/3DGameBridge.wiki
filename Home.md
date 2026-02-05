@@ -44,7 +44,7 @@ In order to keep the repo somewhat clean, we set up [a doc containing the code c
 This is often due to the Epic Games overlay. One of the SR SDK's DLLs is protected which causes a crash inside the overlay. To resolve this issue, [follow this guide](https://docs.google.com/document/d/1zqN5OTA6qQcOVg4sCsEolUwo8az4_cQGtYxPW43lPEY/edit?usp=sharing).
 
 ## Other issues
-Please refer to the ``Known limitations and issues`` section of the [Game Bridge Installation Guide](https://docs.google.com/document/d/1ZlB1LhWfolDzp-nI4ojzc0AbdSv05lwYqka7FpztK8Y/edit?usp=sharing).
+Please refer to the ``Known limitations and issues`` section of the [Game Bridge Installation Guide](https://github.com/JoeyAnthony/3DGameBridgeProjects/blob/main/INSTALL.md).
 
 ## Questions & Feedback
 If you have any questions or feedback, please contact either [@Bram](https://discordapp.com/users/150228832002113536) or [@Joey](https://discordapp.com/users/191631836009463819) on [our Discord community server](https://discord.gg/K46jgbzwDa).
